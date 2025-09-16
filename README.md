@@ -12,7 +12,7 @@ Este projeto é uma API REST para gerenciamento de produtos, construída com Spr
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/josercf/FIAP-2025-MS-1S.git
+git clone https://github.com/Mauro0805/FIAP-2025-MS-1S.git
 cd FIAP-2025-MS-1S
 ```
 
